@@ -1,11 +1,11 @@
 {
  "user": "MohamadRizk-Official",
- "updated": "2026-11-27T16:43:19+00:00",
- "totalCommits": 3533,
- "yearCommits": 3533,
- "activeDays": 75,
+ "updated": "2026-11-28T15:35:28+00:00",
+ "totalCommits": 3639,
+ "yearCommits": 3639,
+ "activeDays": 76,
  "longestStreak": 28,
- "currentStreak": 19,
+ "currentStreak": 20,
  "publicRepos": 9,
  "privateRepos": 15,
  "busiestDay": {
@@ -1505,7 +1505,11 @@
   },
   {
    "d": "2026-11-27",
-   "n": 68
+   "n": 128
+  },
+  {
+   "d": "2026-11-28",
+   "n": 46
   }
  ],
  "recent": [
@@ -1513,241 +1517,241 @@
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T14:06:01Z"
+   "date": "2026-11-28T15:32:13Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T14:05:19Z"
+   "date": "2026-11-28T15:31:05Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T14:04:54Z"
+   "date": "2026-11-28T15:17:46Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T14:04:37Z"
+   "date": "2026-11-28T15:15:23Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T13:06:28Z"
+   "date": "2026-11-28T15:15:13Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T13:06:05Z"
+   "date": "2026-11-28T15:13:44Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T13:05:33Z"
+   "date": "2026-11-28T15:13:13Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T13:04:46Z"
+   "date": "2026-11-28T15:13:07Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T09:31:34Z"
+   "date": "2026-11-28T15:12:51Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T09:29:21Z"
+   "date": "2026-11-28T15:12:05Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T09:07:16Z"
+   "date": "2026-11-28T15:11:58Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T08:59:56Z"
+   "date": "2026-11-28T15:11:43Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T08:44:26Z"
+   "date": "2026-11-28T15:11:31Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T08:16:10Z"
+   "date": "2026-11-28T15:11:23Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T08:14:52Z"
+   "date": "2026-11-28T15:10:59Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T07:34:48Z"
+   "date": "2026-11-28T15:10:41Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T07:17:28Z"
+   "date": "2026-11-28T15:10:25Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T06:51:23Z"
+   "date": "2026-11-28T15:10:21Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T05:16:09Z"
+   "date": "2026-11-28T15:10:04Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T05:16:02Z"
+   "date": "2026-11-28T14:57:25Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T05:15:49Z"
+   "date": "2026-11-28T06:40:00Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T05:15:36Z"
+   "date": "2026-11-28T06:08:31Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T05:15:02Z"
+   "date": "2026-11-28T05:50:55Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T05:14:26Z"
+   "date": "2026-11-28T05:29:49Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-27T05:13:42Z"
+   "date": "2026-11-28T05:17:53Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-26T06:29:56Z"
+   "date": "2026-11-28T05:13:55Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-26T06:24:03Z"
+   "date": "2026-11-28T04:49:13Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-26T06:00:43Z"
+   "date": "2026-11-28T04:00:47Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-26T05:57:44Z"
+   "date": "2026-11-28T01:50:47Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-26T05:56:47Z"
+   "date": "2026-11-28T01:25:47Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-26T05:44:59Z"
+   "date": "2026-11-27T22:30:59Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-26T05:34:44Z"
+   "date": "2026-11-27T22:17:58Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-26T05:21:43Z"
+   "date": "2026-11-27T21:50:17Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-26T04:49:04Z"
+   "date": "2026-11-27T20:54:15Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-26T04:48:26Z"
+   "date": "2026-11-27T20:49:24Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-11-26T04:48:01Z"
+   "date": "2026-11-27T20:21:28Z"
   },
   {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-11-26T04:43:30Z"
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/cc6169e08c7a405888840253b279cec784cba999",
+   "message": "docs(issues): note a migration header that does not name its rollback [skip ci]",
+   "date": "2026-11-27T17:55:56Z"
   },
   {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-11-26T04:41:31Z"
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/2b70400eaae8c204301fc3d84ebbd25bccf09620",
+   "message": "test(package): check scripts run real files, SQL scenarios cover recent migrations and key libraries are pinne",
+   "date": "2026-11-27T17:54:52Z"
   },
   {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-11-26T04:30:41Z"
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/fe19c8899955859648ba62045d270f1c155acade",
+   "message": "docs(testing): list the repository checks and what to do when one fails [skip ci]",
+   "date": "2026-11-27T17:54:31Z"
   },
   {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-11-26T04:19:00Z"
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/62a8b8023f8df4cd643c9f6a160d1b59a48d652c",
+   "message": "test(brand): check footer and brand links lead to pages the build serves [skip ci]",
+   "date": "2026-11-27T17:54:17Z"
   }
  ],
  "privateDays": {
@@ -1793,7 +1797,8 @@
   "2026-09-26": 8,
   "2026-09-25": 1,
   "2026-10-21": 1,
-  "2026-11-27": 68,
+  "2026-11-28": 46,
+  "2026-11-27": 98,
   "2026-11-26": 184,
   "2026-10-06": 13,
   "2026-09-22": 10,
