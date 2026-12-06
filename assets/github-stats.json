@@ -1,11 +1,11 @@
 {
  "user": "MohamadRizk-Official",
- "updated": "2026-12-05T15:41:12+00:00",
- "totalCommits": 4880,
- "yearCommits": 4880,
- "activeDays": 83,
+ "updated": "2026-12-06T15:43:11+00:00",
+ "totalCommits": 4964,
+ "yearCommits": 4964,
+ "activeDays": 84,
  "longestStreak": 28,
- "currentStreak": 27,
+ "currentStreak": 28,
  "publicRepos": 9,
  "privateRepos": 16,
  "busiestDay": {
@@ -27,34 +27,6 @@
   ]
  ],
  "year": [
-  {
-   "d": "2025-11-30",
-   "n": 0
-  },
-  {
-   "d": "2025-12-01",
-   "n": 0
-  },
-  {
-   "d": "2025-12-02",
-   "n": 0
-  },
-  {
-   "d": "2025-12-03",
-   "n": 0
-  },
-  {
-   "d": "2025-12-04",
-   "n": 0
-  },
-  {
-   "d": "2025-12-05",
-   "n": 0
-  },
-  {
-   "d": "2025-12-06",
-   "n": 0
-  },
   {
    "d": "2025-12-07",
    "n": 0
@@ -1509,7 +1481,11 @@
   },
   {
    "d": "2026-12-05",
-   "n": 83
+   "n": 128
+  },
+  {
+   "d": "2026-12-06",
+   "n": 39
   }
  ],
  "recent": [
@@ -1517,241 +1493,241 @@
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T15:10:00Z"
+   "date": "2026-12-06T13:50:27Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T15:09:47Z"
+   "date": "2026-12-06T13:47:54Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T15:08:44Z"
+   "date": "2026-12-06T13:46:22Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T15:08:25Z"
+   "date": "2026-12-06T13:46:01Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T06:44:12Z"
+   "date": "2026-12-06T13:45:40Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T06:25:45Z"
+   "date": "2026-12-06T13:45:33Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T06:15:14Z"
+   "date": "2026-12-06T13:45:09Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T06:07:45Z"
+   "date": "2026-12-06T13:44:56Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:25:38Z"
+   "date": "2026-12-06T13:44:52Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:25:38Z"
+   "date": "2026-12-06T13:44:27Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:24:24Z"
+   "date": "2026-12-06T13:44:27Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:24:03Z"
+   "date": "2026-12-06T13:44:27Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:23:36Z"
+   "date": "2026-12-06T13:44:03Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:21:27Z"
+   "date": "2026-12-06T13:44:03Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:21:27Z"
+   "date": "2026-12-06T13:43:46Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:20:56Z"
+   "date": "2026-12-06T00:24:25Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:20:31Z"
+   "date": "2026-12-06T00:03:28Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:19:57Z"
+   "date": "2026-12-05T23:23:51Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:19:51Z"
+   "date": "2026-12-05T23:00:02Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:07:13Z"
+   "date": "2026-12-05T22:48:41Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T05:05:04Z"
+   "date": "2026-12-05T22:38:21Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T02:38:51Z"
+   "date": "2026-12-05T20:33:05Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-05T00:02:11Z"
+   "date": "2026-12-05T20:30:20Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-04T20:01:47Z"
+   "date": "2026-12-05T20:13:03Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-04T19:54:07Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-04T19:47:53Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-04T19:44:40Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-04T19:06:23Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-04T18:53:56Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-04T18:31:14Z"
+   "date": "2026-12-05T20:05:28Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/73d50d9f0d7bb53be6bb4e0110c4fe05ced5030d",
-   "message": "test(recovery): cover reset link storage, expiry and single use [skip ci]",
-   "date": "2026-12-04T17:55:44Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/0f0325f798dc691abe1d87b973f1f13f9a621ef2",
+   "message": "docs: add glossary of terms used in code and guides [skip ci]",
+   "date": "2026-12-05T19:26:37Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/3b5d8a70e9989afd1402dac8b33a1d7a6589dfdc",
-   "message": "test(across): cover mapStrings and its skipped reference fields [skip ci]",
-   "date": "2026-12-04T17:54:32Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/b7c9ff1349ab7009f81a65a1ca3f4f097df9d1f3",
+   "message": "test(studymap): cover overview, options, caution and unseen-name helpers [skip ci]",
+   "date": "2026-12-05T19:26:22Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/ae5c325b27cbddca621ade60a5077b2b06e93a0d",
-   "message": "docs(found-issues): note the singular-minute wording in allowance [skip ci]",
-   "date": "2026-12-04T17:53:13Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/c6a689dc22f53450390f769a5cd221fd7d762b9b",
+   "message": "docs(across): explain passage selection and saved item resolution [skip ci]",
+   "date": "2026-12-05T19:26:00Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/0b4a9b65acbadc2cfac24eab8d2c7117a51c51c6",
-   "message": "docs(modules): list the new tests in the module index [skip ci]",
-   "date": "2026-12-04T17:53:06Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/9201dcfcc36b7013c18e2a47cbd89352643acca9",
+   "message": "test(service): cover short-answer grading guards [skip ci]",
+   "date": "2026-12-05T19:25:43Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/37919a8cedb384d48b2712d35b4ccedf7dcbc3ff",
-   "message": "docs(testing): index the new settings, names, pricing, continuation and clean tests [skip ci]",
-   "date": "2026-12-04T17:53:01Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/3bdc18e63138a8d64d420cbb29d867a1286cb473",
+   "message": "test(voice-guard): cover voice sampling and centroids [skip ci]",
+   "date": "2026-12-05T19:24:20Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/20855cb3982669df0ee4c46aa22a21e30973002b",
-   "message": "docs(testing): index the new seek, timing-plan and align-words tests [skip ci]",
-   "date": "2026-12-04T17:53:01Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/e05fc1fa19033f6e3ff45a2b6268b43b6ac96f0e",
+   "message": "docs(found-issues): note Across double space and fmtHours rounding [skip ci]",
+   "date": "2026-12-05T19:24:03Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/c81777c5a2a2536a2ccb27eafd80d0fdbee4b419",
-   "message": "test(clean): cover what the clean view removes and keeps [skip ci]",
-   "date": "2026-12-04T17:52:33Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/d3bd4850658ddb2082bb69019ded9e4332a3a36f",
+   "message": "test(across): cover passage selection over budget [skip ci]",
+   "date": "2026-12-05T19:24:03Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/812d1e3989d94997ed96ebfb0f8402fe4b637d0d",
-   "message": "test(align-words): cover word mapping and sentence onsets [skip ci]",
-   "date": "2026-12-04T17:51:32Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/5996e6c970341bcbbe88def471aa74c67db471d9",
+   "message": "test(across): cover saved item resolution and study-map excerpt ids [skip ci]",
+   "date": "2026-12-05T19:23:29Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/4a2a5526db337db54974e884b1322da1edbb583f",
-   "message": "test(seek): cover quietPoint dips, scale and short spans [skip ci]",
-   "date": "2026-12-04T17:50:18Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/a3192528df933404f8daaff6be6e572967faadbd",
+   "message": "test(retrieve): cover bm25 scoring and excerpt formatting [skip ci]",
+   "date": "2026-12-05T19:21:56Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/a250a10018fc0bf2945e9f7baa3f88bdd158c3cb",
-   "message": "test(continuation): cover cut and continuation marking rules [skip ci]",
-   "date": "2026-12-04T17:48:57Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/f12587b4815412dd9df301136dfe231fe4269a17",
+   "message": "docs(study): add guide to the study item guards [skip ci]",
+   "date": "2026-12-05T19:21:31Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/c6b573cb84f8793dc79d31d2522aac2c9e54b216",
+   "message": "test(study): cover attribution, duplicate, coverage and ref-inheritance guards [skip ci]",
+   "date": "2026-12-05T19:21:22Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/68d670935d7dc7c48a5d7015a3fea324fe2a237d",
+   "message": "test(focus-review): cover review list order and practice selection [skip ci]",
+   "date": "2026-12-05T19:20:47Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-05T19:20:42Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/a48bf6503718099696393140793725e50b2dcdf8",
+   "message": "test(tools): cover card counts and unverified draft details [skip ci]",
+   "date": "2026-12-05T19:19:23Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/28d90587af564a401d204f57afb3e993a526e0f8",
+   "message": "test(study): cover shuffle, balanced keys and true/false picking [skip ci]",
+   "date": "2026-12-05T19:19:20Z"
   }
  ],
  "privateDays": {
@@ -1798,7 +1774,7 @@
   "2026-09-26": 8,
   "2026-09-25": 1,
   "2026-10-21": 1,
-  "2026-12-05": 83,
+  "2026-12-05": 109,
   "2026-12-04": 172,
   "2026-12-02": 180,
   "2026-12-01": 156,
@@ -1807,6 +1783,7 @@
   "2026-11-28": 129,
   "2026-11-27": 98,
   "2026-11-26": 184,
+  "2026-12-06": 39,
   "2026-10-06": 13,
   "2026-09-22": 10,
   "2026-09-21": 6,
