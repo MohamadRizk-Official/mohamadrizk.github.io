@@ -1,11 +1,11 @@
 {
  "user": "MohamadRizk-Official",
- "updated": "2026-12-09T21:07:57+00:00",
- "totalCommits": 5602,
- "yearCommits": 5602,
- "activeDays": 87,
- "longestStreak": 31,
- "currentStreak": 31,
+ "updated": "2026-12-10T22:52:38+00:00",
+ "totalCommits": 5743,
+ "yearCommits": 5743,
+ "activeDays": 88,
+ "longestStreak": 32,
+ "currentStreak": 32,
  "publicRepos": 9,
  "privateRepos": 17,
  "busiestDay": {
@@ -1497,7 +1497,11 @@
   },
   {
    "d": "2026-12-09",
-   "n": 175
+   "n": 179
+  },
+  {
+   "d": "2026-12-10",
+   "n": 137
   }
  ],
  "recent": [
@@ -1505,241 +1509,241 @@
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-09T19:28:41Z"
+   "date": "2026-12-10T22:47:22Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-09T19:27:25Z"
+   "date": "2026-12-10T22:13:42Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-09T19:10:53Z"
+   "date": "2026-12-10T22:10:43Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-09T19:05:45Z"
+   "date": "2026-12-10T21:54:37Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-09T18:44:15Z"
+   "date": "2026-12-10T21:02:21Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-09T18:44:09Z"
+   "date": "2026-12-10T20:12:57Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-09T18:44:06Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:43:56Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:43:45Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:43:40Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:43:34Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:43:34Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:43:26Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:43:16Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:43:06Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:41:46Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:41:46Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:41:39Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T18:41:36Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T05:46:54Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T05:43:42Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T05:42:00Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T05:38:41Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T05:38:11Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T05:35:33Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T05:24:57Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T05:06:27Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T04:42:57Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T04:05:09Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-09T03:00:34Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-08T19:03:16Z"
+   "date": "2026-12-10T20:07:15Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/b86c6c0cceba5bad117960d841284bda566c9a0b",
-   "message": "docs(database): courses, folder memberships and exam dates [skip ci]",
-   "date": "2026-12-08T17:53:17Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/2f7e9892f8d98d4cd2d4d003f561b0b88c86b1d5",
+   "message": "test(captcha): cover script load failure, retry and reuse of a loaded script [skip ci]",
+   "date": "2026-12-10T19:36:13Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/e414d40e900cb9ad63fef7809bf815eee18e9653",
-   "message": "docs(database): insights, notes and Ask answers tables [skip ci]",
-   "date": "2026-12-08T17:53:05Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/2ed30d9de079e81114f6614b6a37e6563315e77e",
+   "message": "docs(testing): list the 14 tests the index was missing [skip ci]",
+   "date": "2026-12-10T19:35:39Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/b3ff8e4e3107d5a22d5c2b996d5f9e98dba6a2e2",
-   "message": "docs(database): accounts and saved recordings privileges and policies [skip ci]",
-   "date": "2026-12-08T17:52:54Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/fd78c1810a71d8952652b4b894ab01658b9628b7",
+   "message": "docs(testing): fix a typo in the untested-code guide [skip ci]",
+   "date": "2026-12-10T19:35:36Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/c67e17c6c77f64383c6f468d74cd57ed377c927b",
-   "message": "test(insights): server analysis kinds match the database kind check [skip ci]",
-   "date": "2026-12-08T17:52:54Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/06c597152d4fe56b9f433ded7c39fe59911bbc42",
+   "message": "docs(issues): record launch notes that still name the old supabase/proposed path [skip ci]",
+   "date": "2026-12-10T19:35:25Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/c7d3b92adbb675f8a2a8d875806e954b60648c70",
-   "message": "test(migrations): browser column grants never reach user_id or billing fields [skip ci]",
-   "date": "2026-12-08T17:51:26Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/40d183a8dc476c1d4aaa766c5acfdcd4a4f747d1",
+   "message": "test(docs): check file paths named in the testing, database, api, auth and seo guides [skip ci]",
+   "date": "2026-12-10T19:34:49Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/098ab4f5ed989ec15f7bb150e72ff5d7bd7c56d0",
-   "message": "test(answer-format): claimBefore reads the last sentence before a marker [skip ci]",
-   "date": "2026-12-08T17:51:01Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/4ec6b8a5c381757c65b634b0dd2189a162b1219e",
+   "message": "docs(testing): add this month's new tests to the test index [skip ci]",
+   "date": "2026-12-10T19:34:22Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/14931fff6ed83f7eab1c05113042cf39798b068e",
-   "message": "test(docs): every api function has a linked guide page [skip ci]",
-   "date": "2026-12-08T17:50:43Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/2e740c1b549199b27ff6551af824b1f058911020",
+   "message": "test(details-pop): cover outside clicks and placement near window edges [skip ci]",
+   "date": "2026-12-10T19:34:10Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/6e0b199c501e886d92c136a57664fe91d4851a4a",
-   "message": "test(vercel): function time limits and noindex rules in vercel.json [skip ci]",
-   "date": "2026-12-08T17:50:35Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/7e0e2826e4b5ff5bdf9305438351e840473c5ebb",
+   "message": "test(audio-store): cover open failures, aborted transactions and version changes [skip ci]",
+   "date": "2026-12-10T19:33:47Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/efc9df360b77ea1f63abcabc23e2d8e26a0c7b7b",
-   "message": "test(billing): plan seeds in migrations match the documented lineup [skip ci]",
-   "date": "2026-12-08T17:50:22Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/feb2dbdbfee1094750099f5a1bd9fbec5f0624f2",
+   "message": "test(captcha): drive the enabled Turnstile widget through its states [skip ci]",
+   "date": "2026-12-10T19:33:19Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/6cbdcc3f3fa524192303e8e4c5a907a8a343190f",
+   "message": "test(auth): check the Supabase key map of apply-email-templates against subjects.json [skip ci]",
+   "date": "2026-12-10T19:32:50Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/0f27cbff65bf961c0aa899bff3b3647cdba636c8",
+   "message": "test(breath): cover sentenceStartsTimed properties and fallbacks [skip ci]",
+   "date": "2026-12-10T19:32:26Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/f01fc3a12ff7a6e7361f291745833c04d44c5600",
+   "message": "docs(testing): describe how to list functions no test calls [skip ci]",
+   "date": "2026-12-10T19:31:53Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/5792bcc6f5fbe0f134306bf87a67f14803b0a401",
+   "message": "docs(testing): correct why the billing database variables are set first [skip ci]",
+   "date": "2026-12-10T19:30:31Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/3d81fa08572312d38c48922a0a9d07becd4a5082",
+   "message": "docs(testing): explain how the billing server tests stand in for Stripe and the database [skip ci]",
+   "date": "2026-12-10T19:30:22Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/f2df42daf4dc30accae82aadbcd185e2f8a2d628",
+   "message": "test(tools): cover recap participants and unverified-detail flags in drafts [skip ci]",
+   "date": "2026-12-10T19:30:00Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T19:00:55Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T19:00:47Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T19:00:46Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T19:00:35Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T19:00:24Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T19:00:15Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T18:59:48Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T18:59:46Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T18:59:28Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T18:58:53Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T18:58:44Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T18:58:04Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T18:57:54Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T18:57:44Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T18:57:34Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T14:38:08Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T14:30:00Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-10T00:45:41Z"
   }
  ],
  "privateDays": {
@@ -1776,7 +1780,7 @@
   "2026-10-01": 13,
   "2026-09-30": 7,
   "2026-09-29": 6,
-  "2026-12-09": 175,
+  "2026-12-09": 179,
   "2026-12-08": 163,
   "2026-12-07": 178,
   "2026-12-03": 176,
@@ -1799,6 +1803,7 @@
   "2026-11-28": 129,
   "2026-11-27": 98,
   "2026-11-26": 184,
+  "2026-12-10": 109,
   "2026-10-06": 13,
   "2026-09-22": 10,
   "2026-09-21": 6,
