@@ -1,11 +1,11 @@
 {
  "user": "MohamadRizk-Official",
- "updated": "2026-12-15T01:52:57+00:00",
- "totalCommits": 6295,
- "yearCommits": 6295,
- "activeDays": 93,
- "longestStreak": 37,
- "currentStreak": 37,
+ "updated": "2026-12-16T02:23:57+00:00",
+ "totalCommits": 6413,
+ "yearCommits": 6413,
+ "activeDays": 94,
+ "longestStreak": 38,
+ "currentStreak": 38,
  "publicRepos": 9,
  "privateRepos": 19,
  "busiestDay": {
@@ -1493,7 +1493,11 @@
   },
   {
    "d": "2026-12-15",
-   "n": 17
+   "n": 79
+  },
+  {
+   "d": "2026-12-16",
+   "n": 56
   }
  ],
  "recent": [
@@ -1501,181 +1505,187 @@
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:15:27Z"
+   "date": "2026-12-16T01:50:26Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:15:27Z"
+   "date": "2026-12-16T01:50:18Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:14:46Z"
+   "date": "2026-12-16T01:50:07Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:14:39Z"
+   "date": "2026-12-16T01:50:04Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:14:39Z"
+   "date": "2026-12-16T01:49:54Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:13:50Z"
+   "date": "2026-12-16T01:49:51Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:13:38Z"
+   "date": "2026-12-16T01:49:38Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:13:38Z"
+   "date": "2026-12-16T01:49:35Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:13:25Z"
+   "date": "2026-12-16T01:49:17Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:13:10Z"
+   "date": "2026-12-16T01:49:05Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:13:10Z"
+   "date": "2026-12-16T01:49:01Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:12:50Z"
+   "date": "2026-12-16T01:48:39Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:12:45Z"
+   "date": "2026-12-16T01:48:30Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:12:35Z"
+   "date": "2026-12-16T01:48:19Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-15T01:12:27Z"
+   "date": "2026-12-16T01:48:09Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/6f6c5f4f1be75082840cdb42cbcd23fd6beca019",
-   "message": "fix(docs): requestId dedupes only when it is a UUID; test the duplicate-save rule for guides [skip ci]",
-   "date": "2026-12-14T20:19:11Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/fcf1e9cfe24d3b36bfe5c0135e3e07deb9e3f408",
+   "message": "test(speakers): keep the two talking-time gates in step at 5 s and at their people limits [skip ci]",
+   "date": "2026-12-15T18:57:31Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/aac56288d51666cede664887a2521bf3c284bb6a",
-   "message": "docs(api): describe the across stream, the search-words step and the guide response [skip ci]",
-   "date": "2026-12-14T20:17:14Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/9db67177cc3082d7dc62bdd4eb097179c44bba60",
+   "message": "docs(testing): add a table of every testing guide to TESTING.md, including the unlinked billing page [skip ci]",
+   "date": "2026-12-15T18:53:46Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/b51f579e22632af365f0f1c5088cc51833c44df0",
-   "message": "test(across): cover the combined study guide and its failure path end to end [skip ci]",
-   "date": "2026-12-14T20:15:28Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/bb95b7f1c8ecf7561e06d473368b1f5206a5133c",
+   "message": "docs(testing): update the list of code that tests still cannot reach [skip ci]",
+   "date": "2026-12-15T18:51:44Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/9b2805d6734af080d62aaba1a60c25a6db699da8",
-   "message": "test(billing): cover deleting an account that has a Stripe customer [skip ci]",
-   "date": "2026-12-14T20:12:57Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/68a742c65aa5d4ff781d5c29af742013aa6180a8",
+   "message": "test(grounding): check groundStructured references and quotes on generated model results [skip ci]",
+   "date": "2026-12-15T18:49:42Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/dcc4f30e514d3206b9aea31e66ab5f410bceb666",
-   "message": "docs(testing): record the 2026-12-14 block-coverage run and what is still open [skip ci]",
-   "date": "2026-12-14T20:10:44Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/a058759339d96233f035c13936207a44b3f3488c",
+   "message": "docs(testing): list the new generated-input tests and what they check [skip ci]",
+   "date": "2026-12-15T18:47:31Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/715d6616a77b63bb2496513351fdef87efcb375d",
-   "message": "test(provider): the mock provider is never used on a production deployment [skip ci]",
-   "date": "2026-12-14T20:07:04Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/9a988d7816da612bfb0e15d2b7a33cd7d44929da",
+   "message": "test(grounding): check groundAnswer citations and flags on generated model answers [skip ci]",
+   "date": "2026-12-15T18:43:52Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/015c8f3cda7d7ac52e63a33d0c908d6512d94f97",
-   "message": "test(across): cover when the search-words step runs, read from the usage log [skip ci]",
-   "date": "2026-12-14T20:05:11Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/fe16170608e33512fc9c111f5605c3d53ca72f28",
+   "message": "test(tool-settings): check every combination of choices and hostile input; record array-valued settings in FOU",
+   "date": "2026-12-15T18:41:42Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/0cbf73841dd460ae5f15cfa8d324285d68fa1b17",
-   "message": "test(billing): cover relinking a customer from subscription metadata and stopping orphans [skip ci]",
-   "date": "2026-12-14T20:02:59Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/60d4694dbc1fdb5aaaec6ea846238d6fdb9897af",
+   "message": "test(studymap): check applyChecks bookkeeping on generated items and checker replies [skip ci]",
+   "date": "2026-12-15T18:39:14Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/222de28ac3d79d7833e097cca0d92c5b86a5e327",
-   "message": "test(billing): cover customer reuse, live-account refusal and open-checkout tidying [skip ci]",
-   "date": "2026-12-14T20:01:04Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/a43a4eacc259a0017a6a5201de915b232259560c",
+   "message": "test(ai): check task timeouts against the function limits; record the ignored stream timeout in FOUND-ISSUES [",
+   "date": "2026-12-15T18:37:03Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/a4536356524583ae3b0458c0fd8d479c2591aa37",
-   "message": "test(export): cover how the PDF export loads its font from the site [skip ci]",
-   "date": "2026-12-14T19:57:17Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/6688bd9b09f5f311c3071454faffa6c12bfde975",
+   "message": "docs(issues): add an at-a-glance table to FOUND-ISSUES [skip ci]",
+   "date": "2026-12-15T18:34:31Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/45f5e117ff72467178df37f81a062ce76cdbce0e",
-   "message": "docs(testing): explain how to test the /api handlers end to end without a network [skip ci]",
-   "date": "2026-12-14T19:55:20Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/714bd7c2fbca45f161bc17edc932a305b17e3520",
+   "message": "test(segments): check clock round trips and citation splitting on generated input [skip ci]",
+   "date": "2026-12-15T18:32:31Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/9e10b4ea44899a951a5a86a0f811ccc1bfc9d83f",
-   "message": "test(api): cover short-answer grading verdicts and refusals through /api/tools [skip ci]",
-   "date": "2026-12-14T19:53:25Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/9a5ec6c9a88c161e655ecc5dd61ce02c2f528293",
+   "message": "docs(modules): describe the first speaker engine's pipeline from segmentation to verification [skip ci]",
+   "date": "2026-12-15T18:28:39Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/af6e856775c1e9f24f1a1c5c19330c68567a0be3",
-   "message": "test(api): drive /api/across for asks, saved history, guides and plan limits [skip ci]",
-   "date": "2026-12-14T19:51:20Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/ba5ba03133f15910ce924caeaf556c07acb0a408",
+   "message": "test(srs): check spaced-review rules over long generated rating sequences [skip ci]",
+   "date": "2026-12-15T18:26:25Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/2b6643eecf73935a894185056e609390c633046a",
-   "message": "test(api): drive ask, insights and tools after sign-in with the in-memory store and the mock AI [skip ci]",
-   "date": "2026-12-14T19:49:10Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/0894eb46fd785601885e177d750da6a51e1863ab",
+   "message": "test(clean): check cleaner and loop cutter properties; record leftover punctuation in FOUND-ISSUES [skip ci]",
+   "date": "2026-12-15T18:20:39Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/a8eb532b955196b5c1c024f98d34c7486ecbc114",
-   "message": "test(billing): cover a correctly signed webhook reaching the event handler [skip ci]",
-   "date": "2026-12-14T19:46:48Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/05bc9f71ff58540b98d1c0afe27a3a166f067cfe",
+   "message": "test(metrics): check the alignment against an independent edit distance on generated texts [skip ci]",
+   "date": "2026-12-15T18:17:58Z"
+  },
+  {
+   "repo": "mohamadrizk.github.io",
+   "url": "https://github.com/MohamadRizk-Official/mohamadrizk.github.io/commit/0bb5ffcb2f5758a238dbcc61acb174c40007b6ec",
+   "message": "HR Studios: add Summit Life Group (12 projects), match hr-studios.com order",
+   "date": "2026-12-15T17:29:11Z"
   },
   {
    "repo": null,
@@ -1730,12 +1740,6 @@
    "url": null,
    "message": null,
    "date": "2026-12-13T18:35:25Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-13T18:34:35Z"
   }
  ],
  "privateDays": {
@@ -1804,7 +1808,8 @@
   "2026-09-22": 10,
   "2026-09-21": 6,
   "2026-09-15": 4,
-  "2026-12-15": 17,
+  "2026-12-16": 56,
+  "2026-12-15": 49,
   "2026-11-23": 144,
   "2026-11-21": 132,
   "2026-11-20": 97
