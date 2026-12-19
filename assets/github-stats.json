@@ -1,12 +1,12 @@
 {
  "user": "MohamadRizk-Official",
- "updated": "2026-12-18T12:52:06+00:00",
- "totalCommits": 6903,
- "yearCommits": 6903,
- "activeDays": 96,
- "longestStreak": 40,
- "currentStreak": 40,
- "publicRepos": 9,
+ "updated": "2026-12-19T12:16:18+00:00",
+ "totalCommits": 7100,
+ "yearCommits": 7100,
+ "activeDays": 97,
+ "longestStreak": 41,
+ "currentStreak": 41,
+ "publicRepos": 10,
  "privateRepos": 19,
  "busiestDay": {
   "d": "2026-11-11",
@@ -14,11 +14,11 @@
  },
  "languages": [
   [
-   "HTML",
-   3
+   "JavaScript",
+   4
   ],
   [
-   "JavaScript",
+   "HTML",
    3
   ],
   [
@@ -1505,99 +1505,241 @@
   },
   {
    "d": "2026-12-18",
-   "n": 77
+   "n": 182
+  },
+  {
+   "d": "2026-12-19",
+   "n": 92
   }
  ],
  "recent": [
   {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-18T06:26:21Z"
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/4e5153024f067f11a7ba3806a03aab4007fceed3",
+   "message": "Even branch colour, faded silk ends, unclipped school card glow",
+   "date": "2026-12-19T06:13:46Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/ef72e5a70e20e1ea0330c64502a6c1007e171235",
+   "message": "Phone: shorter cards, swipeable schools, emblem honors, calmer skills",
+   "date": "2026-12-19T06:09:00Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/dabb6316d1db1d4e214e38e9ff72e4df9e94b9ca",
+   "message": "Title line back under the name on the link preview card",
+   "date": "2026-12-19T05:59:18Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/61f1b148cf61a7d31b90331732da00fd6e0ffc8c",
+   "message": "Bigger, bolder name on the link preview card",
+   "date": "2026-12-19T05:58:14Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/0b5aa3a89f1bbe7fcab8af52c2a4809b9387b0c3",
+   "message": "Link preview card centred for WhatsApp's square crop",
+   "date": "2026-12-19T05:57:05Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/f841702f5328288f6e58e3ac37b5eb5e9eff3dfc",
+   "message": "Smooth branches, WhatsApp preview, compact phone layout",
+   "date": "2026-12-19T05:50:18Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T06:26:02Z"
+   "date": "2026-12-19T05:48:43Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/56b2680626287acd2eb49869d193c4747a2e2ec5",
+   "message": "Skill tree polish, email copy, softer portrait",
+   "date": "2026-12-19T05:41:03Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:47:55Z"
+   "date": "2026-12-19T05:39:02Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/429433cfec67f0ee509d07fc31c7dc4c242c4ba9",
+   "message": "About story, calmer skill core, contact polish",
+   "date": "2026-12-19T05:29:23Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:47:15Z"
+   "date": "2026-12-19T05:14:55Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:45:22Z"
+   "date": "2026-12-19T05:13:59Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:44:43Z"
+   "date": "2026-12-19T05:13:49Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:27:53Z"
+   "date": "2026-12-19T05:13:40Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:16:11Z"
+   "date": "2026-12-19T05:13:31Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:16:03Z"
+   "date": "2026-12-19T05:13:18Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:15:55Z"
+   "date": "2026-12-19T05:13:01Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:15:25Z"
+   "date": "2026-12-19T05:12:51Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:12:55Z"
+   "date": "2026-12-19T05:11:21Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/604933e566424405dc37cbcaa0e97cc71932f2cc",
+   "message": "Lab depth layers, 3D skill core, ribbon story, and fixes",
+   "date": "2026-12-19T05:11:20Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:12:39Z"
+   "date": "2026-12-19T05:11:12Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:12:28Z"
+   "date": "2026-12-19T05:10:55Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-18T05:12:10Z"
+   "date": "2026-12-19T05:10:01Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-19T05:09:56Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-19T05:09:37Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-19T05:09:31Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-19T05:04:55Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/4f260a68bb4678f5eb4947f932ca0cd33924f71c",
+   "message": "Remove unused garland image",
+   "date": "2026-12-19T04:21:19Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/31bf7eb81e9f14371e390c69f867cecf1e2e993f",
+   "message": "Redesign: lab scene, pouring timeline, skill tree, volunteer story",
+   "date": "2026-12-19T04:21:05Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-19T04:17:44Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-19T04:14:10Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-19T04:14:06Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-19T04:02:15Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/da1f6020ec7626a324fece53f5e17f91e5893db1",
+   "message": "Point share links at Vercel, add .vercelignore",
+   "date": "2026-12-19T03:17:18Z"
+  },
+  {
+   "repo": "batoul-rizk",
+   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/7489285f9cffdd10ad09b4e4ac8cdfc0e68f6461",
+   "message": "Batoul Rizk portfolio site",
+   "date": "2026-12-19T03:14:04Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/6306a2a96c0620606600b7f202e926c55308a2ba",
+   "message": "test(ai): cover usage-check refusals, wait minutes and renewal date [skip ci]",
+   "date": "2026-12-18T17:50:19Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/99dd2df03e0d4a281d95ceaa98c478d7a63bcdda",
+   "message": "test(electric): cover header scroll state and nav indicator placement [skip ci]",
+   "date": "2026-12-18T17:49:21Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/aa5c7159da7b7c788173357100add3c678498eda",
+   "message": "test(answer-format): cover heading levels, nested lists, ragged tables [skip ci]",
+   "date": "2026-12-18T17:48:35Z"
   },
   {
    "repo": null,
@@ -1610,144 +1752,6 @@
    "url": null,
    "message": null,
    "date": "2026-12-17T19:55:44Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/f51d9ad6bf5631440d5de5f95d5d9c1c45fd52ba",
-   "message": "docs(testing): link the QA, SQL, AI-evaluation and speaker-research guides from TESTING.md [skip ci]",
-   "date": "2026-12-17T19:37:38Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/da790205ddb66651055790fdd6fb7e5b8c0385d7",
-   "message": "test(qa): clear the server start-up timer so the stall test ends in 3 s, not 8 [skip ci]",
-   "date": "2026-12-17T19:37:19Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/3a5de2418b184c265aba38046b1d1be1be114d67",
-   "message": "test(qa): run the stalling static server against a fake build [skip ci]",
-   "date": "2026-12-17T19:37:09Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/e79d485045e7c7740300995563b9d43d2d901fbe",
-   "message": "test(qa): check QA and research scripts parse and their imports resolve [skip ci]",
-   "date": "2026-12-17T19:36:13Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/c041d7729cceaab8c796be95a67fcfe3dd354f6e",
-   "message": "docs(testing): map the qa/ folder and its dated reports [skip ci]",
-   "date": "2026-12-17T19:35:49Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/05f9d9fc98774d4961d025b2da9f8bf5636848d2",
-   "message": "test(qa): check harness seed.json matches make-seed.mjs and its recording shapes [skip ci]",
-   "date": "2026-12-17T19:35:24Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/fdc7c6406623f3dc79245e2255f98eabeb312846",
-   "message": "test(docs): keep the QA suite guides in step with qa/ and test:sql [skip ci]",
-   "date": "2026-12-17T19:34:56Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/374c739c699609ca2c6e24e070ee7bff6ffd175a",
-   "message": "docs(accuracy): add a reader's guide to the October 2026 speaker research folder [skip ci]",
-   "date": "2026-12-17T19:32:26Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/b280d214d0b95138b7a3cc283a99cd69b7fc5eaa",
-   "message": "test(breath): cover breathBefore, paragraphStart and sentenceStarts on a known envelope [skip ci]",
-   "date": "2026-12-17T19:31:42Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/7fd9b2833f8103904ccd388e5d87e1e01a88f960",
-   "message": "test(study): cover keepsAttribution stances, spellings and short holder names [skip ci]",
-   "date": "2026-12-17T19:30:45Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/b2f71d4a3b6528cc1685d1792687075e1b79aa3b",
-   "message": "test(qa): check Across fixtures keep their planted ground truth [skip ci]",
-   "date": "2026-12-17T19:26:07Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/ee34249c180789e0ec472c81e7714e9324f9d7d0",
-   "message": "docs(testing): explain the AI evaluation scripts and what each measure means [skip ci]",
-   "date": "2026-12-17T19:25:45Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/566fe9a37fd6a5fd0af075bc7e03da9e332c181a",
-   "message": "docs(testing): name the stripe-real output folder instead of a generated file [skip ci]",
-   "date": "2026-12-17T19:23:32Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/dca8c4d8e65cef058c81bd5f573a95c2b321bfb7",
-   "message": "docs(testing): describe the browser e2e harness, knobs and suites [skip ci]",
-   "date": "2026-12-17T19:21:56Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/1b623225c54d21db9c2f3410465388ec2ac114d9",
-   "message": "docs(testing): explain the isolated Postgres and the qa/sql suites [skip ci]",
-   "date": "2026-12-17T19:21:50Z"
-  },
-  {
-   "repo": "mohamadrizk.github.io",
-   "url": "https://github.com/MohamadRizk-Official/mohamadrizk.github.io/commit/0bb5ffcb2f5758a238dbcc61acb174c40007b6ec",
-   "message": "HR Studios: add Summit Life Group (12 projects), match hr-studios.com order",
-   "date": "2026-12-15T17:29:11Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-14T05:31:15Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-13T23:37:17Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-13T23:22:57Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-13T23:16:35Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-13T22:57:25Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-13T22:55:52Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-13T20:55:49Z"
   }
  ],
  "privateDays": {
@@ -1785,6 +1789,7 @@
   "2026-09-30": 7,
   "2026-09-29": 6,
   "2026-12-09": 179,
+  "2026-12-19": 79,
   "2026-12-08": 163,
   "2026-12-07": 178,
   "2026-12-03": 176,
@@ -1817,7 +1822,7 @@
   "2026-09-21": 6,
   "2026-09-15": 4,
   "2026-12-17": 181,
-  "2026-12-18": 77,
+  "2026-12-18": 179,
   "2026-12-16": 234,
   "2026-12-15": 49,
   "2026-11-23": 144,
