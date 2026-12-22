@@ -1,11 +1,11 @@
 {
  "user": "MohamadRizk-Official",
- "updated": "2026-12-21T15:30:24+00:00",
- "totalCommits": 7415,
- "yearCommits": 7415,
- "activeDays": 99,
- "longestStreak": 43,
- "currentStreak": 43,
+ "updated": "2026-12-22T14:08:02+00:00",
+ "totalCommits": 7488,
+ "yearCommits": 7488,
+ "activeDays": 100,
+ "longestStreak": 44,
+ "currentStreak": 44,
  "publicRepos": 10,
  "privateRepos": 19,
  "busiestDay": {
@@ -1489,7 +1489,11 @@
   },
   {
    "d": "2026-12-21",
-   "n": 56
+   "n": 92
+  },
+  {
+   "d": "2026-12-22",
+   "n": 37
   }
  ],
  "recent": [
@@ -1497,241 +1501,241 @@
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:22:42Z"
+   "date": "2026-12-22T05:21:31Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:21:44Z"
+   "date": "2026-12-22T05:13:24Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:21:44Z"
+   "date": "2026-12-22T05:13:02Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:21:44Z"
+   "date": "2026-12-22T05:12:55Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:21:18Z"
+   "date": "2026-12-22T05:12:50Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:21:18Z"
+   "date": "2026-12-22T05:12:13Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:21:07Z"
+   "date": "2026-12-22T05:10:22Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:21:00Z"
+   "date": "2026-12-22T05:09:51Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:20:12Z"
+   "date": "2026-12-22T05:09:48Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:20:08Z"
+   "date": "2026-12-22T05:09:46Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:20:03Z"
+   "date": "2026-12-22T05:04:43Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:19:44Z"
+   "date": "2026-12-22T05:04:41Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:19:42Z"
+   "date": "2026-12-22T05:02:46Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T04:19:29Z"
+   "date": "2026-12-22T05:02:44Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-21T02:26:25Z"
+   "date": "2026-12-22T04:57:56Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T04:57:54Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T04:53:33Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T04:53:32Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T04:49:26Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T04:42:38Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T04:23:45Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T04:09:23Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T03:53:03Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T03:38:11Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T03:14:52Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T03:14:30Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T03:14:30Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T03:13:17Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T03:12:56Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T03:10:36Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T01:12:16Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T01:12:10Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-22T01:11:36Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/94cb2b56414a5030558fdec995fce86308a88a31",
-   "message": "docs(testing): correct what fillCoverage and transcriptHeader are in the unreached list [skip ci]",
-   "date": "2026-12-21T00:00:06Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/44f7beda4d7f765c27a58b519059be23156d8c8c",
+   "message": "docs(testing): explain how to check the inside of generated Word and PDF files [skip ci]",
+   "date": "2026-12-21T19:31:55Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/465a8f55de63fe2daaefd73c6ea0d6bffc142ae7",
-   "message": "docs(testing): record what a fresh coverage run still leaves unreached [skip ci]",
-   "date": "2026-12-20T23:59:56Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/8b61f2e82b6b3a8b994ba40452c835a4735d9a94",
+   "message": "test(api): cover /api/ask failing after the stream began [skip ci]",
+   "date": "2026-12-21T19:31:49Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/477ea0a6b6e48337b94b31b981ed9945a025ed8a",
-   "message": "test(http): cover malformed tokens, ties and timestamp forms in recovery-token detection [skip ci]",
-   "date": "2026-12-20T23:59:40Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/c954653df8ba0da5ae891dba1b84181d92563138",
+   "message": "test(speakers): the Unknown label is spelled and treated the same across modules [skip ci]",
+   "date": "2026-12-21T19:31:29Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/af2b0d47c41edd7945e95fa2690d6997b7213828",
-   "message": "docs(testing): list the head-basics and migration-order checks in the repository checks table [skip ci]",
-   "date": "2026-12-20T23:59:13Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/15ed98a8324c96a898bbce27d4d6f8997df7fed9",
+   "message": "docs(export): say how the Word, PDF, text and subtitle builders are checked [skip ci]",
+   "date": "2026-12-21T19:30:59Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/e83a30b97ef33beef9e2de30cc8f587087192a63",
-   "message": "docs(testing): describe the stand-in WebGL context used for the sound wave [skip ci]",
-   "date": "2026-12-20T23:59:01Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/e9d1093bf0ccbef6c60c421781a767e3b96591f1",
+   "message": "docs(testing): record the 21 December coverage run and what is still open [skip ci]",
+   "date": "2026-12-21T19:30:49Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/f4df4f5f6ab33032146b1900f0f56c5c14d9387a",
-   "message": "test(electric): cover creating and reusing the ambient background layer [skip ci]",
-   "date": "2026-12-20T23:58:38Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/05c1f5dbed37f5258dd0f4bf91829430ef1c8d03",
+   "message": "test(api): cover unknown kinds, prepare for a meeting and non-object settings on /api/tools [skip ci]",
+   "date": "2026-12-21T19:30:39Z"
   },
   {
    "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/306a3b454b269d67bea6936212aa0a75ba99a47d",
-   "message": "docs(electric): say what the sound wave test covers instead of 'no unit test' [skip ci]",
-   "date": "2026-12-20T23:58:05Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/933e6fec89f5ff96f06c73598f1b5ef103615ba3",
-   "message": "test(electric): cover sound wave mounting, resting and failure paths with a stand-in GL [skip ci]",
-   "date": "2026-12-20T23:58:05Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/ecaf88ab92e5ad1121716a2f01002b61555ced59",
-   "message": "test(across): cover speaker code numbering and name resolution [skip ci]",
-   "date": "2026-12-20T23:57:18Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/b54ed7d0eaa1d73450fa0807cb8858ace5802252",
-   "message": "test(quiz): cover the 75% rule, alternatives and typo limits of instant short-answer grading [skip ci]",
-   "date": "2026-12-20T23:56:59Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/3e99b237e9c5ebf3ea9f127d24bb9ac0a142f5e6",
-   "message": "test(audio-store): cover the KB/MB/GB size wording [skip ci]",
-   "date": "2026-12-20T23:56:36Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/e3422bebf2119f2f7344550fb250c52187742a2b",
-   "message": "test(exam): cover plan step order, study-material kinds and Windows line endings in topics [skip ci]",
-   "date": "2026-12-20T23:56:29Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/f91552438f87d02d3c1ba894e9388ceac56137ae",
-   "message": "docs(found-issues): note the impossible hour in the yearly-billing migration stamp [skip ci]",
-   "date": "2026-12-20T23:53:46Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/9f596715a422f119e5a9708fec4cd9adf392d50a",
-   "message": "test(migrations): check file names, unique stamps and time order [skip ci]",
-   "date": "2026-12-20T23:53:46Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/035a355384b1f5802ee99edf2705cf8cecd44d3d",
-   "message": "test(html): check language, charset, viewport and page scripts on every page [skip ci]",
-   "date": "2026-12-20T23:53:33Z"
-  },
-  {
-   "repo": "batoul-rizk",
-   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/4e5153024f067f11a7ba3806a03aab4007fceed3",
-   "message": "Even branch colour, faded silk ends, unclipped school card glow",
-   "date": "2026-12-19T06:13:46Z"
-  },
-  {
-   "repo": "batoul-rizk",
-   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/ef72e5a70e20e1ea0330c64502a6c1007e171235",
-   "message": "Phone: shorter cards, swipeable schools, emblem honors, calmer skills",
-   "date": "2026-12-19T06:09:00Z"
-  },
-  {
-   "repo": "batoul-rizk",
-   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/dabb6316d1db1d4e214e38e9ff72e4df9e94b9ca",
-   "message": "Title line back under the name on the link preview card",
-   "date": "2026-12-19T05:59:18Z"
-  },
-  {
-   "repo": "batoul-rizk",
-   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/61f1b148cf61a7d31b90331732da00fd6e0ffc8c",
-   "message": "Bigger, bolder name on the link preview card",
-   "date": "2026-12-19T05:58:14Z"
-  },
-  {
-   "repo": "batoul-rizk",
-   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/0b5aa3a89f1bbe7fcab8af52c2a4809b9387b0c3",
-   "message": "Link preview card centred for WhatsApp's square crop",
-   "date": "2026-12-19T05:57:05Z"
-  },
-  {
-   "repo": "batoul-rizk",
-   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/f841702f5328288f6e58e3ac37b5eb5e9eff3dfc",
-   "message": "Smooth branches, WhatsApp preview, compact phone layout",
-   "date": "2026-12-19T05:50:18Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-19T05:48:43Z"
-  },
-  {
-   "repo": "batoul-rizk",
-   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/56b2680626287acd2eb49869d193c4747a2e2ec5",
-   "message": "Skill tree polish, email copy, softer portrait",
-   "date": "2026-12-19T05:41:03Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-19T05:39:02Z"
-  },
-  {
-   "repo": "batoul-rizk",
-   "url": "https://github.com/MohamadRizk-Official/batoul-rizk/commit/429433cfec67f0ee509d07fc31c7dc4c242c4ba9",
-   "message": "About story, calmer skill core, contact polish",
-   "date": "2026-12-19T05:29:23Z"
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/cacbbb36e073d9294ef2c8b63e40540fbc91a561",
+   "message": "test(service): refuse recordings over the token ceiling and list state without the study map [skip ci]",
+   "date": "2026-12-21T19:27:59Z"
   }
  ],
  "privateDays": {
@@ -1745,6 +1749,7 @@
   "2026-11-12": 159,
   "2026-11-19": 110,
   "2026-11-17": 158,
+  "2026-12-22": 37,
   "2026-11-04": 4,
   "2026-10-30": 22,
   "2026-10-27": 7,
@@ -1802,7 +1807,7 @@
   "2026-09-21": 6,
   "2026-09-15": 4,
   "2026-12-17": 181,
-  "2026-12-21": 55,
+  "2026-12-21": 75,
   "2026-12-20": 103,
   "2026-12-18": 179,
   "2026-12-16": 234,
