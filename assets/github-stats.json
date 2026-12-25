@@ -1,11 +1,11 @@
 {
  "user": "MohamadRizk-Official",
- "updated": "2026-12-24T13:58:41+00:00",
- "totalCommits": 7883,
- "yearCommits": 7883,
- "activeDays": 102,
- "longestStreak": 46,
- "currentStreak": 46,
+ "updated": "2026-12-25T13:53:45+00:00",
+ "totalCommits": 8087,
+ "yearCommits": 8087,
+ "activeDays": 103,
+ "longestStreak": 47,
+ "currentStreak": 47,
  "publicRepos": 10,
  "privateRepos": 19,
  "busiestDay": {
@@ -1501,7 +1501,11 @@
   },
   {
    "d": "2026-12-24",
-   "n": 52
+   "n": 153
+  },
+  {
+   "d": "2026-12-25",
+   "n": 103
   }
  ],
  "recent": [
@@ -1509,97 +1513,151 @@
    "repo": null,
    "url": null,
    "message": null,
+   "date": "2026-12-25T13:11:14Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:11:04Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:11:00Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:10:41Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:09:41Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:09:38Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:09:00Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:08:34Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:08:22Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:08:09Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:07:45Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:07:39Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:07:23Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:06:52Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T13:06:37Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T07:06:49Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T02:02:27Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T01:52:41Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
+   "date": "2026-12-25T01:27:05Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/f326e329f8ad99080e087e48d1948bb87c7f57f7",
+   "message": "docs(testing): put the details-panel test in alphabetical order in the index [skip ci]",
+   "date": "2026-12-24T19:26:38Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/5cdccd4217df58fe9a3dae8f4be3493446ac004a",
+   "message": "docs(testing): add the two new tests to the test index [skip ci]",
+   "date": "2026-12-24T19:25:17Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/946567d6dafca13fb4bdca22fb8e92d9e1a66703",
+   "message": "docs(related-material): describe the details panel and list the new tests in the module index [skip ci]",
+   "date": "2026-12-24T19:23:56Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/096d862f754e108c7ccdf1bc9b0e770be58c1c89",
+   "message": "test(mock-ai): cover the fill call and AI_MOCK_UNCOVERED for the study coverage pass [skip ci]",
+   "date": "2026-12-24T19:23:43Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/38111a172fa1a49247d1e10f5500a0315e8ad877",
+   "message": "test(related-material): cover the coming-soon details panel opened by the add button [skip ci]",
+   "date": "2026-12-24T19:23:24Z"
+  },
+  {
+   "repo": null,
+   "url": null,
+   "message": null,
    "date": "2026-12-24T04:25:27Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:13:15Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:13:04Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:12:44Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:12:14Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:12:07Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:11:18Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:10:08Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:09:47Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:09:27Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:07:47Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:07:08Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:06:47Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:05:00Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:04:47Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-24T04:03:48Z"
   },
   {
    "repo": null,
@@ -1690,60 +1748,6 @@
    "url": null,
    "message": null,
    "date": "2026-12-22T05:09:46Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-22T05:04:43Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-22T05:04:41Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-22T05:02:46Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-22T05:02:44Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-22T04:57:56Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-22T04:57:54Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-22T04:53:33Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-22T04:53:32Z"
-  },
-  {
-   "repo": null,
-   "url": null,
-   "message": null,
-   "date": "2026-12-22T04:49:26Z"
   }
  ],
  "privateDays": {
@@ -1782,6 +1786,7 @@
   "2026-09-30": 7,
   "2026-09-29": 6,
   "2026-12-09": 179,
+  "2026-12-25": 103,
   "2026-12-23": 201,
   "2026-12-19": 190,
   "2026-12-08": 163,
@@ -1815,7 +1820,7 @@
   "2026-09-22": 10,
   "2026-09-21": 6,
   "2026-09-15": 4,
-  "2026-12-24": 52,
+  "2026-12-24": 148,
   "2026-12-17": 181,
   "2026-12-21": 75,
   "2026-12-20": 103,
