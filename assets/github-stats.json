@@ -1,11 +1,11 @@
 {
  "user": "MohamadRizk-Official",
- "updated": "2026-12-31T14:37:46+00:00",
- "totalCommits": 8913,
- "yearCommits": 8913,
- "activeDays": 109,
- "longestStreak": 53,
- "currentStreak": 53,
+ "updated": "2027-01-01T15:00:51+00:00",
+ "totalCommits": 9088,
+ "yearCommits": 9088,
+ "activeDays": 110,
+ "longestStreak": 54,
+ "currentStreak": 54,
  "publicRepos": 10,
  "privateRepos": 19,
  "busiestDay": {
@@ -1501,7 +1501,11 @@
   },
   {
    "d": "2026-12-31",
-   "n": 31
+   "n": 97
+  },
+  {
+   "d": "2027-01-01",
+   "n": 109
   }
  ],
  "recent": [
@@ -1509,91 +1513,103 @@
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T04:02:56Z"
+   "date": "2027-01-01T14:18:12Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T04:02:27Z"
+   "date": "2027-01-01T14:18:08Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T04:02:19Z"
+   "date": "2027-01-01T14:17:59Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T04:01:42Z"
+   "date": "2027-01-01T14:17:47Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T04:01:37Z"
+   "date": "2027-01-01T14:17:36Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T04:01:28Z"
+   "date": "2027-01-01T14:15:01Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T04:01:07Z"
+   "date": "2027-01-01T14:14:56Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T04:01:02Z"
+   "date": "2027-01-01T14:14:45Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T03:59:45Z"
+   "date": "2027-01-01T14:14:20Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T03:59:23Z"
+   "date": "2027-01-01T14:14:08Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T03:59:15Z"
+   "date": "2027-01-01T14:13:49Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T03:58:35Z"
+   "date": "2027-01-01T14:13:38Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T03:58:24Z"
+   "date": "2027-01-01T14:13:21Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T03:58:11Z"
+   "date": "2027-01-01T14:12:03Z"
   },
   {
    "repo": null,
    "url": null,
    "message": null,
-   "date": "2026-12-31T03:58:00Z"
+   "date": "2027-01-01T14:11:47Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/92afe7b98b51f7b281130a5615d81a7b2ccdec26",
+   "message": "docs(testing): record the 2026-12-31 coverage run and why fillCoverage cannot run [skip ci]",
+   "date": "2026-12-31T19:27:23Z"
+  },
+  {
+   "repo": "sparkscribe",
+   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/fd352d90171f5e3fc5b5574b443b32acc896f03a",
+   "message": "test(tools): pin which Create tools run on study engine 3 and which list an itemsKey [skip ci]",
+   "date": "2026-12-31T19:26:51Z"
   },
   {
    "repo": "sparkscribe",
@@ -1672,18 +1688,6 @@
    "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/07e9f63b866408f11843fbbcb912de6163da2632",
    "message": "test(routes): internal links, redirects and API calls all resolve to real targets [skip ci]",
    "date": "2026-12-30T23:56:06Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/0d8c2f11cd897c09687245c5664f4efc3a0a380b",
-   "message": "test(source): no debugger, eval or document.write; console.log only where intended [skip ci]",
-   "date": "2026-12-30T23:55:48Z"
-  },
-  {
-   "repo": "sparkscribe",
-   "url": "https://github.com/MohamadRizk-Official/sparkscribe/commit/4c3255a162321dad0feb4934d10861fffa85b65c",
-   "message": "test(seo): the noindex header rule matches exactly the pages tagged noindex [skip ci]",
-   "date": "2026-12-30T23:55:37Z"
   },
   {
    "repo": null,
@@ -1819,7 +1823,8 @@
   "2026-09-15": 4,
   "2026-12-24": 148,
   "2026-12-17": 181,
-  "2026-12-31": 27,
+  "2027-01-01": 109,
+  "2026-12-31": 91,
   "2026-12-30": 98,
   "2026-12-29": 83,
   "2026-12-28": 139,
